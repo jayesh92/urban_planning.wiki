@@ -1,4 +1,4 @@
-This page lists the steps to operate the Urban Planning Tool.
+This page lists the steps to operate the Urban Planning Tool and a brief insights about the functionalities.
 
 Currently, the game play is single-player. Before the main player starts, we have an option to tag places on the map. After tagging the role of the main player starts.
 
@@ -33,7 +33,9 @@ Currently, we do not consider any factors like sewage, flyovers, uneven terrain 
 ### Negotiation ###
 
 Once the road has been constructed, we have a feature to Negotiate. During this phase we provide a list of all those entities which are objected by your current cost and this tool helps to negotiate the amount to be paid to the property owner.
-**Note**: We have only taken the obstruction cost as during negotiation, construction cost of the said road has not been taken into account.
+
+**Note**: We have only taken the obstruction cost during negotiation, construction cost of the said road has not been taken into account.
+
 This has been modelled linearly and does not fall below the margin which was entered during the tagging of this object.
 
 * Click on **Negotiate**
