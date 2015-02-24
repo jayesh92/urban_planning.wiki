@@ -2,7 +2,7 @@ This page steps to operate the Urban Planning Tool.
 
 Currently, the game play is single-player. Before the main player starts, we have an option to tag places on the map. After tagging the role of the main player starts.
 
-#### Steps for tagging ####
+#### Tagging ####
 * Enter your budget for road construction
 * Select Tag Dataset
 * Form will appear
@@ -19,3 +19,32 @@ Currently, the game play is single-player. Before the main player starts, we hav
 * Click on "Finish" from top navigation bar, to move to next phase i.e, Road construction
 * If you want to tag more, Click on "Reset" from top navigation bar and perform the same steps again.
 
+
+#### Road construction ####
+
+Currently, we do not consider any factors like sewage, flyovers etc. We have only take the obstruction cost as a parameter. For the current demo we have taken into consideration an area in Mumbai, India
+
+* Click on **Draw Path**
+* On the map canvas, select the points of your road.
+* After this step, Click on **Process Path**
+* All those properties which are objected by the construction of this road will be calculated and also the money demanded by them to negotiate will be shown.
+* We can select **Construction Cost** to show what is the cost of road constructed till now.
+
+### Negotiation ###
+
+Once the road has been constructed, we have a feature to Negotiate. During this phase we provide a list of all those entities which are objected by your current cost and this tool helps to negotiate the amount to be paid to the property owner.
+This has been modelled linearly and does not fall below the margin which was entered during the tagging of this object.
+
+* Click on **Negotiate**
+* Right pane with the list of properties which have any objection is shown
+* Select any of the object and enter your amount, and click on submit
+* Since, its currently modelled into the AI, the output messages are quite verbose and lets the player know what's going in the game !
+
+### Safe Path ###
+
+This feature provides an AI generated safe-path, i.e., an alternate path which does not disturb any of the property owners.
+
+* Click on **Safe Path**
+* Right pane with the list of properties which have any objection is shown
+* Select one or more of the properties and click submit
+* A graphic visualization of which intermediate point needs to be moved where is shown and on hovering on the new suggestion bounces the obstruction raising entity.
