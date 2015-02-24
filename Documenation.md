@@ -2,8 +2,9 @@ This page lists the steps to operate the Urban Planning Tool and a brief insight
 
 Currently, the game play is single-player. Before the main player starts, we have an option to tag places on the map. After tagging the role of the main player starts.
 
+As soon as you fire the road, It prompts to enter the total budget of your road construction. Enter any amount in INR. This can also be changed later. From here, game first moves on to the tagging phase.
+
 #### Tagging ####
-* Enter your budget for road construction
 * Select Tag Dataset
 * Form will appear
     + Shape Field: If you want to enter a circular shaped property, enter `circle`, else enter `rectangle`.
@@ -41,11 +42,11 @@ This has been modelled linearly and does not fall below the margin which was ent
 * Click on **Negotiate**
 * Right pane with the list of properties which have any objection is shown
 * Select any of the object and enter your amount, and click on submit
-* Since, its currently modelled into the AI, the output messages are quite verbose and lets the player know what's going in the game !
+* Since, its currently modelled into the AI, the output messages are quite verbose and lets the player know what's going on in the game !
 
 ### Safe Path ###
 
-This feature provides an AI generated safe-path, i.e., an alternate path which does not disturb any of the property owners.
+This feature provides an AI generated safe-path, i.e., an alternate path which does not disturb any of the property owners who have raised objections.
 
 * Click on **Safe Path**
 * Right pane with the list of properties which have any objection is shown
