@@ -1,4 +1,4 @@
-This page steps to operate the Urban Planning Tool.
+This page lists the steps to operate the Urban Planning Tool.
 
 Currently, the game play is single-player. Before the main player starts, we have an option to tag places on the map. After tagging the role of the main player starts.
 
