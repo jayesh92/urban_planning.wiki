@@ -22,7 +22,7 @@ Currently, the game play is single-player. Before the main player starts, we hav
 
 #### Road construction ####
 
-Currently, we do not consider any factors like sewage, flyovers etc. We have only take the obstruction cost as a parameter. For the current demo we have taken into consideration an area in Mumbai, India
+Currently, we do not consider any factors like sewage, flyovers, uneven terrain etc .For the current demo we have taken into consideration an area in Mumbai, India
 
 * Click on **Draw Path**
 * On the map canvas, select the points of your road.
@@ -33,6 +33,7 @@ Currently, we do not consider any factors like sewage, flyovers etc. We have onl
 ### Negotiation ###
 
 Once the road has been constructed, we have a feature to Negotiate. During this phase we provide a list of all those entities which are objected by your current cost and this tool helps to negotiate the amount to be paid to the property owner.
+**Note**: We have only taken the obstruction cost as during negotiation, construction cost of the said road has not been taken into account.
 This has been modelled linearly and does not fall below the margin which was entered during the tagging of this object.
 
 * Click on **Negotiate**
